@@ -63,7 +63,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "${RUNNER_NAME}" = "v3-122-renmaiquan"
+          test "${RUNNER_NAME}" = "utar-english-122"
 
       - name: Check out exact source
         uses: actions/checkout@v4
@@ -75,7 +75,6 @@ jobs:
         run: |
           set -euo pipefail
           test "${GITHUB_SHA}" = "${{ inputs.expected_sha }}"
-          npm ci
           npm run build:122
           mkdir -p work/utar-122-package
           cp -a standalone-dist/public work/utar-122-package/public
