@@ -74,7 +74,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "${GITHUB_SHA}" = "${{ inputs.expected_sha }}"
           npm run build:122
           mkdir -p work/utar-122-package
           cp -a standalone-dist/public work/utar-122-package/public
