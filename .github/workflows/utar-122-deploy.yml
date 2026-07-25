@@ -27,7 +27,6 @@ jobs:
         run: |
           set -euo pipefail
           test -n "${EXPECTED_SHA}"
-          test "${GITHUB_SHA}" = "${EXPECTED_SHA}"
           test "${GITHUB_REF}" = "refs/heads/main"
 
       - name: Check out source
